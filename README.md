@@ -70,7 +70,7 @@ This system helps to reduce manual paperwork, save time, and manage student reco
 
 9. Result Correction: As an authorized staff member, I want to correct marks, so that student results remain accurate.
 
-## Acceptance Criteria – 10 User Stories
+## Acceptance Criteria – 09 User Stories
 
 US01 – Login and Authentication
 
